@@ -1,0 +1,246 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#title{
+    margin: 0;
+}
+.text{
+    font-weight: normal;
+}
+.menubar{
+    cursor: pointer;
+}
+.container{
+    background-color: lightgreen;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.magi{
+    background-color: green;
+    padding:8px 16px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.word{
+    color: green;
+}
+p{
+    margin-bottom: 25;
+    max-width: 500px;
+}
+.yes{
+    margin-right: 5px;
+}
+.juju{
+    background-color: green;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 16px;
+    cursor: pointer;
+}
+.dele{
+    background-color: white;
+    color: green;
+    padding: 12px 24px;
+    border: 2px solid green;
+    cursor: pointer;
+    border-radius:10px ;
+    margin-top: 20px;
+}
+.hero-container{
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:90px;
+    width: 100%;
+    height: 100;
+}
+.color{
+    color: green;
+}
+.jude{
+    width: 60%;
+    height: 60%;
+    padding: 60px;
+}
+.hero-text{
+    max-width: 55%;
+    padding: 50px 0px;
+}
+.kits{
+    font-size: 45px;
+}
+.love{
+    text-align: center;
+    font-size: 40px;
+}
+.box{
+    background-color:white;
+    border-radius: 15px;
+    border: 5px solid whitesmoke;
+    padding: 10px 15px;
+    margin-bottom: 25px;
+    display: inline-block;
+    margin-left: 15px;
+    margin-right: 25px;
+    flex: 1 1 280px;
+}
+    .features{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+}
+
+    
+.this{
+    display: block;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+.senior{
+    background-color: whitesmoke;
+    position: relative;
+    margin-top: 50px;
+    padding-bottom: 90px;
+    
+}
+.solo{
+    width: 60%;
+    padding-bottom: 50px;
+}
+.yaya{
+    display: flex;
+    align-items: center;
+    gap: 0px;
+    padding-bottom: 40px;
+}
+.never{
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 140px;
+    font-weight: bold;
+    padding: 20px;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.mee{
+    font-size: 50px;
+    font-weight: bold;
+}
+.job {
+  position: relative;
+  top: -120px;
+}
+.inside{
+    background-color: white;
+    border-radius: 5%;
+    width: 70%;
+    margin: 80px auto 0px;
+    padding: 40px;
+    max-width: 900px;
+
+}
+.slow{
+    width: 50%;
+    height: 40%;
+}
+.thomus{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.learn{
+    background-color: greenyellow;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 140px;
+    font-weight: bold;
+    padding: 20px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+.hard{
+    font-weight: bold;
+    font-size: 52px;
+}
+.easy{
+    font-weight: bold;
+    font-size: 52px;
+    color: green;
+}
+.ope{
+    position: relative;
+    padding-top: -60px;
+}
+.bobby{
+    background-color: darkgreen;
+    position: relative;
+    padding: 30px 20px;
+}
+.big-contain{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+.mytext{
+    font-size: 60px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    padding-top: -70px;
+}
+.oladotun{
+    background-color: white;
+    border-radius: 4%;
+    width: 250px;
+    height: 400px;
+}
+.circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: yellow;
+  color: black;
+
+display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 12px;
+  text-align: center;
+  margin: 20px auto;
+}
+.john{
+   background-color: white;
+    border-radius: 4%;
+    width: 250px;
+    height: 400px; 
+}
+.jane{
+    background-color: white;
+    border-radius: 4%;
+    width: 250px;
+    height: 400px;
+}
+.Sarah{
+    background-color: white;
+    border-radius: 4%;
+    width: 250px;
+    height: 400px;
+}
+
